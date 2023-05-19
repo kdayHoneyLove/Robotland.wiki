@@ -4,7 +4,7 @@ You may ask your self what is a Honey dog?
 
 ***
 
-> What is dog?
+### What is dog?
 >> [Wikipedia](https://en.wikipedia.org/wiki/Dog) definition of a dog, is a domesticated descendant of the wolf. Also called the domestic dog, it derived from the extinct Pleistocene wolves, and the modern wold is the dog's nearest living relatives. Dogs were the first species to be domesticated by hunter-gatherers over 15,000 years ago before the development of agriculture. Due to their long association with humans, dogs have expanded to a large number of domestic individuals and gained the ability to thrive on a starch-rich diet that would inadequate for other canids. 
 
 ***
