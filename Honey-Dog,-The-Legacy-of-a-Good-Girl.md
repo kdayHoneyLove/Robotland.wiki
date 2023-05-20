@@ -97,7 +97,7 @@ Deadline to fix bugs before Production (V: 2-8 years old)
 ***
 
 Your Honey dog must be cared for in a specific way to keep her happy and thriving. Below is a step by step guide of what is required for maximum Honey enjoyment.  
-1. First thing in the morning you must walk your Honey. This good girl will hold it all night, so there is no need to clean up messes wehn awakening. 
+1. First thing in the morning you must walk your Honey. This good girl will hold it all night, so there is no need to clean up messes when awakening. 
 2. After their morning walk you must feed them a cup of food
 3. They can be left alone with out incident for 10 hours
 4. They must be walked 2 miles a day
