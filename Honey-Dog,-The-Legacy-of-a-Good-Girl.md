@@ -19,8 +19,8 @@ The most difficult version to deal with in the life cycle of a good dog. At time
 
 ### Bugs to be fixed before Beta Young Adult: 
 1. Chewing everything in direct view
-2. Potting training issues
-3. Chasing cat sister
+2. House training issues
+3. Chases cat sister
 4. Sheds a lot
 5. Escaping the back yard to go play with the old man down the street
 
@@ -42,7 +42,7 @@ Deadline to fix bugs before Beta (V: 1-2 Years Old)
 
 ### Bugs to be fixed before Production ###
 1. Potty training issues continue
-2. Chasing her cat sister
+2. Chasing their cat sister
 3. Not able to stay next to owner off leash
 4. Running into the neighbor house because thunder scared her
  
