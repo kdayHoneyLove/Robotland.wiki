@@ -47,7 +47,7 @@ Deadline to fix bugs before Beta (V: 1-2 Years Old)
 4. Running into the neighbor house because thunder scared her
  
 
-Deadline to fix bugs before Production V: 2-8 years old
+Deadline to fix bugs before Production (V: 2-8 years old)
 
 ***
 
@@ -79,7 +79,7 @@ Deadline to fix bugs before Production V: 2-8 years old
 
 *** 
 
-### Legacy Code Maintenance 
+### Legacy Code Maintenance (V: 8 years and counting) 
 
 ![646331DB-DC75-42CD-A458-BB60F89D2330_1_105_c](https://github.com/kdayHoneyLove/Robotland/assets/134108441/12cef963-5a6f-4a45-a65b-31bb9389ea1e)
  
