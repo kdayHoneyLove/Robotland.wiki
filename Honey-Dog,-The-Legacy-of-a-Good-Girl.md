@@ -1,7 +1,7 @@
 # The Development Cycle of a Good Dog 
 
 ## What is a good dog? ##
->> In short, she is a dog from South Central Texas, named Honey. Found in a box on the side of the road 11 years ago. She has developed from a sandbox puppy. Full of bugs and behavioral issues. To beta young adult. With a strong foundation for building towards being a good dog. To a production ready senior. With legacy code that is the envy of all other dogs.  
+In short, she is a dog from South Central Texas, named Honey. Found in a box on the side of the road 11 years ago. She has developed from a sandbox puppy. Full of bugs and behavioral issues. To beta young adult. With a strong foundation for building towards being a good dog. To a production ready senior. With legacy code that is the envy of all other dogs.  
 
 ***
 
