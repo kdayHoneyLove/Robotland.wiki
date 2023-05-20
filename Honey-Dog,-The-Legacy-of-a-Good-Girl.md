@@ -1,7 +1,7 @@
 # The Development Cycle of a Good Dog 
 
 ## What is a good dog? ##
-In short, she is a dog from South Central Texas, named Honey. Found in a box on the side of the road 11 years ago. She has developed from a sandbox puppy. Full of bugs and behavioral issues. To beta young adult. With a strong foundation for building towards being a good dog. To a production ready senior. With legacy code that is the envy of all other dogs.  
+She is a dog from South Central Texas, named Honey. Found in a box on the side of the road 11 years ago. She has developed from a sandbox puppy. Full of bugs and behavioral issues. To beta young adult. With a strong foundation for building towards being a good dog. To a production ready senior. With legacy code that is the envy of all other dogs.  
 
 ***
 
@@ -13,7 +13,7 @@ The most difficult version to deal with in the life cycle of a good dog. At time
 ### Feature of a puppy ##
 1. Has short nose
 2. Cute 
-3. Both ears was laying down 
+3. Both ears are laying down 
 4. Paws smell like fritos 
 5. Does not trust humans 
 
@@ -22,7 +22,7 @@ The most difficult version to deal with in the life cycle of a good dog. At time
 2. House training issues
 3. Chases cat sister
 4. Sheds a lot
-5. Escaping the back yard to go play with the old man down the street
+5. Escapes the back yard to go play with the old man down the street
 
 Deadline to fix bugs before Beta (V: 1-2 Years Old)
 
@@ -57,7 +57,7 @@ Deadline to fix bugs before Production V: 2-8 years old
 
 ### Features of the adult ##
 1. One ear sticks up
-2. Long limbs
+2. Chonky 
 3. Long nose
 4. Affectionate
 5. Well socialized 
