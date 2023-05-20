@@ -73,7 +73,8 @@ Deadline to fix bugs before Production V: 2-8 years old
 4. Takes care of kitten owner adopted
 5. Forces owner to go for walks and socialize 
 6. Is gentle with all creatures 
-7. Makes coming home from a long day just a little bit better
+7. Has an all white nose
+8. Makes coming home from a long day just a little bit better
 
 
 *** 
