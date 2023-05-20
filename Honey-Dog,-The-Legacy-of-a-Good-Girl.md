@@ -86,7 +86,8 @@ Deadline to fix bugs before Production V: 2-8 years old
 1. Continued socialization 
 2. Change their diet to a raw diet to help them age gracefully 
 3. Take them everywhere with you
-4. 
+4. Increased vet visits
+
 
 
 
@@ -96,4 +97,9 @@ Deadline to fix bugs before Production V: 2-8 years old
 
 Your Honey dog must be cared for in a specific way to keep her happy and thriving. Below is a step by step guide of what is required for maximum Honey enjoyment.  
 1. First thing in the morning you must walk your Honey. This good girl will hold it all night, so there is no need to clean up messes wehn awakening. 
-2. After her morning walk you must 
+2. After their morning walk you must feed them a cup of food
+3. They can be left alone with out incident for 10 hours
+4. They must be walked 2 miles a day
+5. After walk they must be given another cup of food
+6. They must be taken outside two more times before sleep
+7. You must give them head pet and tell them they are good 
